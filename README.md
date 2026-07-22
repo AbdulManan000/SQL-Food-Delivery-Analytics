@@ -55,12 +55,11 @@ The following diagram shows the relationship between all tables.
 ```text
 Food_Delivery_SQL_Project/
 
-│
-├── schema.sql
-├── seed_data.sql
-├── basic_queries.sql
-├── business_insights.sql
-├── schema_diagram.png
+├── sql_scripts
+├      ├── schema.sql
+├      ├── DATA.sql
+├      ├── BASIC_QUERIES.sql
+├      ├── Insights_with_adv_sql.sql 
 └── README.md
 ```
 
@@ -105,7 +104,7 @@ schema.sql
 Run:
 
 ```text
-seed_data.sql
+DATA.sql
 ```
 
 ### 5. Execute the query files
@@ -113,9 +112,9 @@ seed_data.sql
 Run:
 
 ```text
-basic_queries.sql
+BASIC_QUERIES.sql
 
-business_insights.sql
+Insights_with_adv_sql.sql
 ```
 
 ---
